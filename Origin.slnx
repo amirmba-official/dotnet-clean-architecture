@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Origin.Application/Origin.Application.csproj" />
+  <Project Path="Origin.Domain/Origin.Domain.csproj" />
+  <Project Path="Origin.Infrastructure/Origin.Infrastructure.csproj" />
+  <Project Path="Origin.Presentation/Origin.Presentation.csproj" />
+</Solution>

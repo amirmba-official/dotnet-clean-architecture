@@ -1,0 +1,12 @@
+E:\Projects\Postgres Origin\Origin\Origin.Domain\bin\Debug\net10.0\Origin.Domain.deps.json
+E:\Projects\Postgres Origin\Origin\Origin.Domain\bin\Debug\net10.0\Origin.Domain.dll
+E:\Projects\Postgres Origin\Origin\Origin.Domain\bin\Debug\net10.0\Origin.Domain.pdb
+E:\Projects\Postgres Origin\Origin\Origin.Domain\obj\Debug\net10.0\Origin.Domain.csproj.AssemblyReference.cache
+E:\Projects\Postgres Origin\Origin\Origin.Domain\obj\Debug\net10.0\Origin.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projects\Postgres Origin\Origin\Origin.Domain\obj\Debug\net10.0\Origin.Domain.AssemblyInfoInputs.cache
+E:\Projects\Postgres Origin\Origin\Origin.Domain\obj\Debug\net10.0\Origin.Domain.AssemblyInfo.cs
+E:\Projects\Postgres Origin\Origin\Origin.Domain\obj\Debug\net10.0\Origin.Domain.csproj.CoreCompileInputs.cache
+E:\Projects\Postgres Origin\Origin\Origin.Domain\obj\Debug\net10.0\Origin.Domain.dll
+E:\Projects\Postgres Origin\Origin\Origin.Domain\obj\Debug\net10.0\refint\Origin.Domain.dll
+E:\Projects\Postgres Origin\Origin\Origin.Domain\obj\Debug\net10.0\Origin.Domain.pdb
+E:\Projects\Postgres Origin\Origin\Origin.Domain\obj\Debug\net10.0\ref\Origin.Domain.dll

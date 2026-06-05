@@ -1,0 +1,15 @@
+E:\Projects\Postgres Origin\Origin\Origin.Application\bin\Debug\net10.0\Origin.Application.deps.json
+E:\Projects\Postgres Origin\Origin\Origin.Application\bin\Debug\net10.0\Origin.Application.dll
+E:\Projects\Postgres Origin\Origin\Origin.Application\bin\Debug\net10.0\Origin.Application.pdb
+E:\Projects\Postgres Origin\Origin\Origin.Application\bin\Debug\net10.0\Origin.Domain.dll
+E:\Projects\Postgres Origin\Origin\Origin.Application\bin\Debug\net10.0\Origin.Domain.pdb
+E:\Projects\Postgres Origin\Origin\Origin.Application\obj\Debug\net10.0\Origin.Application.csproj.AssemblyReference.cache
+E:\Projects\Postgres Origin\Origin\Origin.Application\obj\Debug\net10.0\Origin.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projects\Postgres Origin\Origin\Origin.Application\obj\Debug\net10.0\Origin.Application.AssemblyInfoInputs.cache
+E:\Projects\Postgres Origin\Origin\Origin.Application\obj\Debug\net10.0\Origin.Application.AssemblyInfo.cs
+E:\Projects\Postgres Origin\Origin\Origin.Application\obj\Debug\net10.0\Origin.Application.csproj.CoreCompileInputs.cache
+E:\Projects\Postgres Origin\Origin\Origin.Application\obj\Debug\net10.0\Origin.A.0678CF07.Up2Date
+E:\Projects\Postgres Origin\Origin\Origin.Application\obj\Debug\net10.0\Origin.Application.dll
+E:\Projects\Postgres Origin\Origin\Origin.Application\obj\Debug\net10.0\refint\Origin.Application.dll
+E:\Projects\Postgres Origin\Origin\Origin.Application\obj\Debug\net10.0\Origin.Application.pdb
+E:\Projects\Postgres Origin\Origin\Origin.Application\obj\Debug\net10.0\ref\Origin.Application.dll
